@@ -8,20 +8,22 @@ A single-page application (SPA) built with **React** and **Vite** that delivers 
 
 ## Features
 
-- 🌍 Search weather by city.
-- 📍 Get local forecast using geolocation.
-- 📱 Fully responsive design.
-- ⚡ Fast development with Vite and HMR.
-- 🧼 Linting with ESLint for consistent code quality.
+- **City search**: look up the weather for any city.
+- **Local forecast**: get the forecast for your current location through geolocation.
+- **Responsive design**: works on phones, tablets and desktops.
+- **Fast development**: Vite with hot module replacement.
+- **Consistent code quality**: linting with ESLint.
 
-## Tech Stack
+## Architecture
+
+### Tech Stack
 
 - **React**
 - **Vite**
 - **Axios**
 - **ESLint**
 
-## Used APIs
+### Used APIs
 
 - **Nominatim** - For converting city names into coordinates.
 - **Open-Meteo** - For retrieving weather data based on coordinates.
